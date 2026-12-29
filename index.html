@@ -371,6 +371,66 @@ body:has(#sign:focus-within) #jewel{opacity:.07!important}
 #sound.compact span{display:none}
 #sound.compact[aria-pressed=false]:after{content:'';position:absolute;width:22px;border-top:2px solid currentColor;transform:rotate(45deg)}
 @media (max-width:355px){#schedule h3{font-size:calc(10.6*var(--u))}.event-date{width:98%}.event-links a,.event-links button{padding-inline:calc(2.75*var(--u))}.dates button{font-size:.89rem}}
+.picture .shot:not(.imprint){background-size:175% auto!important;background-position:45% 66%!important;cursor:zoom-in}
+#album{padding:calc(20*var(--u)) 0 calc(19*var(--u))}
+#album h2{font-size:calc(4.2*var(--u))}
+#album .carousel{width:89%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:auto;perspective:none;gap:calc(2.4*var(--u));margin:calc(7*var(--u)) auto 0;touch-action:auto;align-items:center}
+#album .carousel button{display:block;position:relative;inset:auto;width:100%;height:auto;overflow:hidden;padding:calc(1.04*var(--u));border-radius:1px;background:var(--front);box-shadow:0 2px 4px #48140b15,0 7px 15px #48140b10;cursor:zoom-in;touch-action:manipulation}
+#album .carousel .wide{grid-column:1/-1}
+#album .carousel img{display:block;width:100%;height:auto}
+#album .carousel .finalPrint{width:85%;margin:calc(3.1*var(--u)) auto 0;padding:calc(1.6*var(--u))}
+#album .albumTip{font-size:max(13px,calc(3.53*var(--u)));margin:calc(2.8*var(--u)) auto 0;font-style:italic;color:var(--coffee)}
+#jewel.offPhoto{opacity:0!important}
+#sound.byPhotos{right:max(2px,calc((100vw - var(--m))/2 - 22px));width:37px;min-height:37px;height:37px}
+#zoom{width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;aspect-ratio:auto;margin:auto;border-radius:0;background:#160e10;touch-action:pan-y pinch-zoom;user-select:none}
+#zoom .shot{background-color:transparent;touch-action:pan-y pinch-zoom}
+#zoom .counter{position:absolute;top:max(19px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);font:14px/1.6 Book,serif;letter-spacing:.15em;background:#190f10a6;border-radius:24px;padding:3px 15px;color:#fff}
+#zoom button{height:44px;width:44px;background:#211414ab;box-shadow:0 0 0 1px #fff4}
+#zoom .exit{top:max(12px,env(safe-area-inset-top));right:14px}
+#zoom .prev,#zoom .next{transform:translateY(-50%);top:50%}
+@media(orientation:portrait){#zoom .prev,#zoom .next{top:auto;bottom:max(18px,env(safe-area-inset-bottom));transform:none}#zoom .prev{left:calc(50% - 64px)}#zoom .next{right:calc(50% - 64px)}}
+
+.withPrints .hero{height:calc(185*var(--u))}
+.withPrints .story{padding-inline:calc(7.6*var(--u))}
+.withPrints #story article{display:grid;align-items:center;position:relative;grid-template-columns:42% 52%;gap:calc(6.4*var(--u)) 6%;padding:calc(6.5*var(--u)) 0 calc(8*var(--u))}
+.withPrints #story #story2{grid-template-columns:52% 42%}
+.withPrints #story header{max-width:none;margin:0;grid-row:1}
+.withPrints #story1 header{grid-column:2}
+.withPrints #story2 header{grid-column:1}
+.withPrints .story article p{grid-column:1/-1;grid-row:2;text-wrap:balance}
+.withPrints #story1>p{padding-left:calc(2.4*var(--u))}
+.withPrints #story2>p{padding-right:calc(2.4*var(--u))}
+.withPrints #story3>p{padding-inline:calc(2.2*var(--u))}
+.withPrints .story h3{font-size:calc(5.55*var(--u));line-height:1.23;margin:calc(2.6*var(--u)) 0 0}
+.withPrints .story small{font-size:clamp(10.8px,calc(2.92*var(--u)),17px);letter-spacing:.115em;line-height:1.5;text-wrap:balance}
+.withPrints .story small:after{display:block;content:'';width:calc(10.5*var(--u));height:1px;margin-top:calc(2.2*var(--u));background:var(--gold)}
+.storyPrint{position:relative;display:block;cursor:zoom-in;width:100%;background:var(--front);box-shadow:0 2px 4px #48140b1c,0 8px 17px #48140b15;padding:calc(1.1*var(--u));outline:1px solid #ac7e4c40;line-height:0}
+.storyPrint img{width:100%;display:block;object-fit:cover;height:100%}
+.storyPrint.portrait{grid-row:1;aspect-ratio:2/3;transform:rotate(-4deg)}
+#story1 .portrait{grid-column:1}
+#story1 .portrait img{object-position:44% 67%;transform:scale(1.28);transform-origin:44% 73%}
+.storyPrint .photoMat{display:block;overflow:hidden;width:100%;height:100%;position:relative}
+#story2 .portrait{grid-column:2;transform:rotate(4deg)}
+.storyPrint.landscape{grid-column:1/-1;grid-row:3;aspect-ratio:1.5;padding:calc(1.25*var(--u))}
+#story1 .landscape{transform:rotate(1.25deg)}
+#story2 .landscape{transform:rotate(-1.25deg)}
+.withPrints #story1 .bouquet,.withPrints #story2 .bouquet,.withPrints #story3 .bouquet{width:24%;z-index:1;bottom:calc(1*var(--u));right:calc(-10.5*var(--u));left:auto;transform:rotate(7deg)}
+.withPrints #story2 .bouquet{left:calc(-10.5*var(--u));right:auto;transform:scaleX(-1) rotate(7deg)}
+.withPrints #story #story3{display:block;padding:calc(10*var(--u)) 0 calc(6.5*var(--u))}
+.withPrints #story3 small:after{margin-inline:auto}
+.withPrints #story3 h3{font-size:calc(6.7*var(--u));margin-bottom:calc(4*var(--u))}
+.withPrints #story3 .bouquet{display:none}
+.withPrints #story #vows{width:100%;padding:calc(5.5*var(--u)) 0 calc(9*var(--u))}
+.withPrints #vows p{width:88%;margin:0 auto;line-height:1.48;font-size:calc(4.45*var(--u));text-wrap:balance}
+.withPrints #vows .vowPrint{margin:calc(6*var(--u)) auto calc(7*var(--u));width:91%;aspect-ratio:2/3;border-radius:50% 50% 0 0 / 33.33% 33.33% 0 0;padding:calc(1.25*var(--u));outline:1px solid var(--gold);outline-offset:calc(.8*var(--u))}
+.vowPrint .photoMat{border-radius:inherit}
+.vowPrint img{transform:scale(1.18);transform-origin:33% 91%}
+.withPrints #vows .vowPrint:after{content:'';position:absolute;inset:auto -9% -4% auto;background:var(--sprites) 100% 0/200% 200%;width:27%;aspect-ratio:1;filter:drop-shadow(0 3px 4px #36101036);transform:rotate(5deg);pointer-events:none}
+.withPrints #vows p:first-child{font-size:calc(3.9*var(--u));width:85%;opacity:.87}
+.withPrints #vows p:last-child{width:92%}
+.withPrints #story1 header,.withPrints #story2 header{align-self:center}
+@media(max-width:350px){.withPrints .story small{letter-spacing:.09em}.withPrints .story h3{font-size:calc(5.37*var(--u))}}
+
 </style><link rel="preload" href="./assets/v4-wax.webp" as="image" fetchpriority="high"><script src="./assets/v4-three.min.js" async id="webgl"></script><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://thanhtuan0310.github.io/tuanlinh1303/"></head>
 <body class="closed" data-theme="0">
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
@@ -454,8 +514,8 @@ body:has(#sign:focus-within) #jewel{opacity:.07!important}
   </section>
   <section id="album">
    <h2>Album ảnh</h2><div class="ornament"></div>
-   <div class="carousel" tabindex="0" aria-label="Album ảnh cưới, vuốt sang hai bên để xem" role="group"></div>
-   <div class="counter" aria-live="polite"></div>
+   <p class="albumTip">Chạm vào ảnh để xem toàn màn hình</p>
+   <div class="carousel" aria-label="Album ảnh cưới" role="group"></div>
   </section>
   <section id="reception" class="panel">
    <i class="sheet bouquet tr"></i><i class="sheet bouquet bl"></i>
@@ -507,9 +567,9 @@ body:has(#sign:focus-within) #jewel{opacity:.07!important}
  <div id="giftInfo"></div><p>Cảm ơn bạn đã cùng chúng mình đón ngày vui này!</p>
  <button class="pill" id="sendlove">Gửi lời chúc</button>
 </dialog>
-<dialog id="zoom"><button class="exit" aria-label="Đóng">×</button><div class="shot"></div>
+<dialog id="zoom" aria-label="Ảnh cưới"><span class="counter" aria-live="polite"></span><button class="exit" aria-label="Đóng">×</button><div class="shot"></div>
  <button aria-label="Ảnh trước" class="prev">‹</button><button aria-label="Ảnh sau" class="next">›</button></dialog>
-<script type="application/json" id="data">{"groom": "Thanh Tuấn", "bride": "Hồng Linh", "guest": "Quý khách", "hisName": "Đoàn Thanh Tuấn", "herName": "Trịnh Hồng Linh", "hisParents": "Đoàn Thanh Giang\nVũ Thị Chanh", "herParents": "Trịnh Quốc Hoà\nPhạm Thị Liên", "hisHome": "42 Nguyễn Xiển,\nHạc Thành, TP Thanh Hoá", "herHome": "17A Đình Giáp Đông,\nHạc Thành, TP Thanh Hoá", "date": "2027-03-13", "ceremony": "17:30", "lunar": "", "napDate": "2027-03-11", "napTime": "14:00", "napMaps": "", "venue": "Nhà Hàng Anyla", "address": "119 Tống Duy Tân, Hạc Thành,\nTP Thanh Hoá", "maps": "", "title1": "Gửi những người\nthương yêu", "story1": "Có những ngày chúng mình chỉ mong có đủ những người thương yêu bên cạnh. Ngày cưới là một ngày như thế. Tuấn và Linh xin gửi đến bạn lời mời này, mong được gặp bạn trong ngày hai đứa về chung một nhà.", "title2": "Một nhà,\nhai chúng mình", "story2": "Chúng mình mong chờ những điều thật giản dị sau ngày cưới. Một bữa cơm có hai người, một buổi chiều cùng nhau đi dạo, một người để kể cho nghe hôm nay đã vui thế nào.", "title3": "Lời hẹn tháng Ba", "story3": "Tháng Ba này, giữa những người thân yêu, chúng mình sẽ trao nhau đôi nhẫn và lời hẹn đi cùng nhau suốt đời. Mong bạn đến thật sớm để hai đứa kịp đón bạn và cùng chụp một tấm hình kỷ niệm.", "english": "I choose you today, and I will choose you again every morning.", "vow": "Hôm nay mình chọn nhau. Mỗi sớm mai thức dậy, mình vẫn sẽ chọn nhau.", "credit": "Thanh Tuấn & Hồng Linh  ·  13.03.2027", "theme": 0, "images": [], "gifts": ["", ""], "samples": false, "messages": [], "audioData": "./assets/v5-mot-doi.mp3", "audioOffset": 0}</script>
+<script type="application/json" id="data">{"groom":"Thanh Tuấn","bride":"Hồng Linh","guest":"Quý khách","hisName":"Đoàn Thanh Tuấn","herName":"Trịnh Hồng Linh","hisParents":"Đoàn Thanh Giang\nVũ Thị Chanh","herParents":"Trịnh Quốc Hoà\nPhạm Thị Liên","hisHome":"42 Nguyễn Xiển,\nHạc Thành, TP Thanh Hoá","herHome":"17A Đình Giáp Đông,\nHạc Thành, TP Thanh Hoá","date":"2027-03-13","ceremony":"17:30","lunar":"","napDate":"2027-03-11","napTime":"14:00","napMaps":"","venue":"Nhà Hàng Anyla","address":"119 Tống Duy Tân, Hạc Thành,\nTP Thanh Hoá","maps":"","title1":"Gửi những người\nthương yêu","story1":"Có những ngày chúng mình chỉ mong có đủ những người thương yêu bên cạnh. Ngày cưới là một ngày như thế. Tuấn và Linh xin gửi đến bạn lời mời này, mong được gặp bạn trong ngày hai đứa về chung một nhà.","title2":"Một nhà,\nhai chúng mình","story2":"Chúng mình mong chờ những điều thật giản dị sau ngày cưới. Một bữa cơm có hai người, một buổi chiều cùng nhau đi dạo, một người để kể cho nghe hôm nay đã vui thế nào.","title3":"Lời hẹn tháng Ba","story3":"Tháng Ba này, giữa những người thân yêu, chúng mình sẽ trao nhau đôi nhẫn và lời hẹn đi cùng nhau suốt đời. Mong bạn đến thật sớm để hai đứa kịp đón bạn và cùng chụp một tấm hình kỷ niệm.","english":"I choose you today, and I will choose you again every morning.","vow":"Hôm nay mình chọn nhau. Mỗi sớm mai thức dậy, mình vẫn sẽ chọn nhau.","credit":"Thanh Tuấn & Hồng Linh  ·  13.03.2027","theme":0,"images":["./assets/photos/01.webp","./assets/photos/02.webp","./assets/photos/03.webp","./assets/photos/04.webp","./assets/photos/05.webp","./assets/photos/06.webp","./assets/photos/07.webp"],"gifts":["",""],"samples":false,"messages":[],"audioData":"./assets/v5-mot-doi.mp3","audioOffset":0}</script>
 
 <script>// All geometry is modelled in band-radius units. Y points through the centre stone.
 function buildJewel(host) {
@@ -521,7 +581,7 @@ function buildJewel(host) {
  const group=new T.Group();scene.add(group);
  const silver=[],gems=[];
  const shaderVertex=`
- varying vec3 N; varying vec3 point; varying vec3 local; 
+ varying vec3 N; varying vec3 point; varying vec3 local;
  void main(){
    N=normalMatrix*normal;
    local=position;
@@ -872,6 +932,14 @@ function unveil(e){
  setTimeout(()=>{cover.hidden=true;inv.inert=false;body.classList.remove('closed');calculate();tick();},reduced?10:1610);
 }
 cover.onclick=unveil;
+if(location.hash==='#loi-moi'){
+ window.addEventListener('load',async()=>{
+   await document.fonts.ready;
+   cover.hidden=true;inv.inert=false;body.classList.remove('closed');
+   sound.hidden=!song;prepare();reflow();
+   requestAnimationFrame(()=>{$('#story1').scrollIntoView({behavior:'instant'});tick()});
+ },{once:true});
+}
 
 $('.our').onclick=()=>$('#story1').scrollIntoView({behavior:reduced?'instant':'smooth'});
 $('#close').onclick=()=>{
@@ -879,41 +947,76 @@ $('#close').onclick=()=>{
 };
 $$('.exit').forEach(x=>x.onclick=()=>x.closest('dialog').close());
 $$('dialog').forEach(d=>{d.onclick=e=>{const r=d.getBoundingClientRect();if(e.target===d&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)) d.close()}});
-// Size the album to the photos selected for the invitation.
 const album=$('.carousel'),zoom=$('#zoom');
-let focusPhoto=0,blockClick=false;
-function setPhoto(i){
- if(!count)return;
- focusPhoto=(count+i)%count;
- [...album.children].forEach((item,n)=>{
-   let d=(n-focusPhoto+count)%count;
-   if(d>count/2)d-=count;
-   let dist=Math.min(3,Math.abs(d));
-   item.style.zIndex=5-dist;item.style.opacity=[1,1,.65,0][dist];
-   item.style.transform='translateX('+Math.sign(d)*[0,54,84,110][dist]+'%) scale('+[1,.78,.63,.5][dist]+') rotateY('+(-32*Math.sign(d))+'deg)';
-   item.tabIndex=dist>1?-1:0;item.style.pointerEvents=dist>2?'none':'auto';
- });
- $('.counter').textContent=count>1?(focusPhoto+1)+' / '+count:'';
- picture($('#zoom .shot'),focusPhoto);
-}
+const order=count===7?[1,0,3,2,4,5,6]:images.map((_,i)=>i);
 body.classList.toggle('no-album',!count);$('#album').hidden=!count;
-zoom.classList.toggle('single',count===1);album.classList.toggle('single',count===1);
-for(let i=0;i<count;i++){
- const el=document.createElement('button');el.className='shot';el.setAttribute('aria-label','Xem ảnh '+(i+1));picture(el,i);album.append(el);
- el.onclick=()=>{if(blockClick)return;if(i===focusPhoto)zoom.showModal();else setPhoto(i)};
+zoom.classList.toggle('single',count===1);
+let focusPhoto=0,start=null;
+function showPrint(n){
+ if(!count)return;
+ focusPhoto=(n+count)%count;
+ picture($('#zoom .shot'),order[focusPhoto]);
+ $('#zoom .counter').textContent=(focusPhoto+1)+' / '+count;
+ if(!zoom.open)zoom.showModal();
 }
-setPhoto(0);
-$('.next').onclick=()=>setPhoto(focusPhoto+1);$('.prev').onclick=()=>setPhoto(focusPhoto-1);
-for(let el of [album,zoom]){
- let start;
- el.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();setPhoto(focusPhoto+(e.key==='ArrowRight'?1:-1))}};
- el.onpointerdown=e=>{start=[e.clientX,e.clientY]};
- el.onpointercancel=()=>start=null;
- el.onpointerup=e=>{
-  if(!start)return;let dx=e.clientX-start[0],dy=e.clientY-start[1];start=null;
-  if(Math.abs(dx)>30&&Math.abs(dx)>Math.abs(dy)){blockClick=true;setPhoto(focusPhoto-Math.sign(dx));setTimeout(()=>blockClick=false,300)}
- };
+function arrangePrints(){
+ let pending=null;
+ for(const btn of album.children){
+  const im=btn.firstChild;
+  const wide=im.naturalWidth?im.naturalWidth>=im.naturalHeight:[1,2].includes(+btn.dataset.index);
+  btn.classList.toggle('wide',wide);btn.classList.remove('finalPrint');
+  if(wide){if(pending)pending.classList.add('wide');pending=null}
+  else pending=pending?null:btn;
+ }
+ if(pending)pending.classList.add('wide','finalPrint');
 }
+order.forEach((k,n)=>{
+ const btn=document.createElement('button'),im=new Image();
+ btn.dataset.index=k;btn.type='button';btn.setAttribute('aria-label','Phóng to ảnh cưới '+(n+1));
+ im.alt='Ảnh cưới của '+cfg.groom+' và '+cfg.bride+' · '+(n+1);
+ im.width=[1,2].includes(k)?3:2;im.height=[1,2].includes(k)?2:3;
+ im.onload=arrangePrints;im.decoding='async';im.src=images[k];
+ btn.append(im);btn.onclick=()=>showPrint(n);album.append(btn);
+});
+arrangePrints();
+if(count){
+ const front=$('.picture .shot');
+ front.setAttribute('role','button');front.setAttribute('aria-label','Xem ảnh trong phong bì');front.tabIndex=0;
+ front.onclick=()=>showPrint(order.indexOf(0));
+ front.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();front.click()}};
+}
+$('.next').onclick=()=>showPrint(focusPhoto+1);$('.prev').onclick=()=>showPrint(focusPhoto-1);
+zoom.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();showPrint(focusPhoto+(e.key==='ArrowRight'?1:-1))}};
+const largePrint=$('#zoom .shot');
+largePrint.onpointerdown=e=>{if(!e.isPrimary){start=null;return}start=[e.clientX,e.clientY];largePrint.setPointerCapture(e.pointerId)};
+largePrint.onpointercancel=()=>start=null;
+largePrint.onpointerup=e=>{
+ if(!start)return;const dx=e.clientX-start[0],dy=e.clientY-start[1];start=null;
+ if(Math.abs(dx)>32&&Math.abs(dx)>Math.abs(dy))showPrint(focusPhoto-Math.sign(dx));
+};
+
+const hasStoryPhotos=count>=7;
+if(hasStoryPhotos){
+ body.classList.add('withPrints');
+ function includePrint(into,k,kind,label){
+  const button=document.createElement('button'),photo=document.createElement('img'),mat=document.createElement('span');
+  button.className='storyPrint '+kind;button.type='button';
+  button.setAttribute('aria-label','Xem ảnh '+label);
+  photo.src=images[k];photo.alt=label;photo.decoding='async';
+  mat.className='photoMat';mat.append(photo);button.append(mat);
+  button.onclick=()=>showPrint(order.indexOf(k));
+  if(kind==='vowPrint')$(into).lastElementChild.before(button);
+  else if(kind==='portrait')$(into).querySelector('header').after(button);
+  else $(into).append(button);
+ }
+ includePrint('#story1',4,'portrait','hai bạn cùng bó hoa trên đồi thông');
+ includePrint('#story1',1,'landscape','hai bạn bên suối giữa vườn hoa');
+ includePrint('#story2',3,'portrait','hai bạn bên cửa sổ');
+ includePrint('#story2',2,'landscape','hai bạn nắm tay nhau trên hành lang');
+ $('#story3').append($('#vows'));
+ includePrint('#vows',6,'vowPrint','chú rể hôn tay cô dâu dưới nắng chiều');
+}
+
 // Guestbook and attendance. The downloaded copy stores its entries in this browser.
 const sign=$('#sign'),reply=$('#reply'),answer=$('#answer');
 const notice=sign.querySelector('[role=status]'),thanks=answer.querySelector('[role=status]');
@@ -1031,7 +1134,32 @@ function calculate(){
  pose(.53*W,.51,still-.38*W,.296,81,15,8);
  pose(.89*W,.265,Math.min(still-.52*W,.52*H),.305,130,7,17);
  pose(1.2*W,.257,Math.min(.443*H,still-.6*W),.304,101,10,19);
- along('#story1',.23,.46,.37,.309,175,7,10);
+ if(hasStoryPhotos){
+ const point=(sel,at,x,d,yaw,pitch,roll)=>along(sel,at,x,.445,d,yaw,pitch,roll);
+ point('#story1 .portrait',.03,.09,.163,153,12,4);
+ point('#story1 .portrait',.64,.073,.136,190,8,3);
+ point('#story1 p',0,.043,.069,209,10,8);
+ point('#story1 p',1,.043,.069,233,17,12);
+ point('#story1 .landscape',.18,.089,.169,256,10,13);
+ point('#story1 .landscape',.82,.10,.179,284,5,18);
+ point('#story1 .landscape',1.12,.51,.173,326,12,8);
+ point('#story2 .portrait',.04,.89,.168,341,24,3);
+ point('#story2 .portrait',.71,.924,.142,365,9,-4);
+ point('#story2 p',0,.957,.069,378,13,4);
+ point('#story2 p',1,.957,.069,395,15,5);
+ point('#story2 .landscape',.21,.909,.167,411,18,13);
+ point('#story2 .landscape',.78,.91,.184,429,12,8);
+ point('#story2 .landscape',1.15,.77,.177,458,16,-4);
+ point('#story3 header',.20,.885,.158,490,10,-12);
+ point('#story3 p',.16,.956,.11,506,13,-5);
+ point('#story3 p',.86,.956,.11,525,15,-9);
+ point('#vows p',.7,.917,.157,547,7,6);
+ point('#vows .vowPrint',.18,.81,.208,560,12,10);
+ point('#vows .vowPrint',.56,.90,.22,588,28,8);
+ point('#vows .vowPrint',.91,.84,.221,603,12,7);
+ point('#vows p:last-child',.66,.93,.136,616,12,8);
+}else{
+along('#story1',.23,.46,.37,.309,175,7,10);
  along('#story1',.43,.641,.36,.291,217,35,20);
  along('#story1',.69,.735,.35,.304,282,11,18);
  along('#story2',.18,.755,.35,.353,263,16,14);
@@ -1043,6 +1171,7 @@ function calculate(){
  along('#vows',.21,.5,.48,.487,471,5,0);
  along('#vows',.49,.5,.49,.448,545,8,0);
  along('#vows',.82,.5,.49,.392,568,4,0);
+}
 along('#ceremony',.018,.5,.5,.266,627,1,0);
  along('.parents',.36,.5,.5,.199,630,0,0);
  pose(anchor-.40*W,.5,.50*H,.276,694,66,-15);
@@ -1102,6 +1231,7 @@ along('#ceremony',.018,.5,.5,.266,627,1,0);
  poses=clean;
  readAreas=$$('.story article p,.parents,.wish,.street,.occasion h3,.event-links,.place,.event-date,.dates,.formal span,#book .note,#sign,#album .carousel,.when,.end p').map(e=>{let r=e.getBoundingClientRect();return [r.top+scrollY,r.bottom+scrollY]});
 }
+const storyParagraphs=$$('.story article p');
 function tick(){
  raf=0;if(!draw||!poses.length)return;
  const s=Math.max(0,scrollY);let j=1;while(j<poses.length-1&&poses[j][0]<s)j++;
@@ -1117,15 +1247,31 @@ function tick(){
    return a[i]+diff*t*t*(3-2*t)+t*(1-t)*((1-t)*slope(start)-t*slope(end));
  }
  let [x,y,size,yaw,pitch,roll]=[1,2,3,4,5,6].map(interpolate);
+ if(hasStoryPhotos){
+   for(const el of storyParagraphs){
+    const r=el.getBoundingClientRect();
+    const dist=Math.max(0,r.top-y,y-r.bottom);
+    let t=Math.min(1,Math.max(0,(dist/W-.04)/.145));
+    if(t>=1)continue;
+    t=t*t*(3-2*t);
+    const side=el.parentElement.id==='story1'?.044:.956;
+    x=side*W*(1-t)+x*t;size=W*.068*(1-t)+size*t;
+   }
+ }
  const diameter=310*2.106/3.44;
  jewel.style.transform='translate3d('+(L+x-155)+'px,'+(y-155)+'px,0) scale('+size/diameter+')';
  if(reduced){yaw=0;pitch=pitch>80?90:0;roll=0}
  const hash=[yaw,pitch,roll].map(v=>Math.round(v*6)).join();
  if(hash!==lastAngles){draw(yaw,pitch,roll);lastAngles=hash}
  const m=middle.getBoundingClientRect();
+ const prints=album.getBoundingClientRect();
+ const storyRect=$('#story').getBoundingClientRect();
+ const viewingPhotos=(count&&prints.top<H&&prints.bottom>H-74)||(hasStoryPhotos&&storyRect.top<H&&storyRect.bottom>H-74);
+ if(count){jewel.classList.toggle('offPhoto',prints.top<y+size*.84&&prints.bottom>y-size*.84)}
+ sound.classList.toggle('byPhotos',!!viewingPhotos);
  const formBounds=sign.getBoundingClientRect();
  const itinerary=$('#schedule').getBoundingClientRect();
- sound.classList.toggle('compact',itinerary.top<H&&itinerary.bottom>H-92);
+ sound.classList.toggle('compact',viewingPhotos||itinerary.top<H&&itinerary.bottom>H-92);
  const overActions=$$('.event-links,.dates').some(el=>{const box=el.getBoundingClientRect();return box.top<H-8&&box.bottom>H-82});
  sound.classList.toggle('overForm',overActions||formBounds.top < H-8 && formBounds.bottom > H-82);
  middle.style.opacity=Math.abs(m.top+m.height/2-y)<size*.31?'0':'1';
@@ -1197,7 +1343,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
@@ -1291,7 +1437,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
@@ -1384,7 +1530,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
